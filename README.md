@@ -1,6 +1,7 @@
 # Dhvanil Sharma
 
-Computer science student at LaSalle College, working toward a career in **cybersecurity**.
+IT Support analyst at the Top Insurance Organization in Canada.
+Computer science graduate at LaSalle College, working toward a career in **cybersecurity**.
 
 ## Currently
 
@@ -27,4 +28,4 @@ A native macOS menu bar app for arranging external monitors: drag-and-snap canva
 
 ## Goals
 
-Land an entry-level security role (SOC analyst, security analyst or similar), keep building in public, and keep learning.
+Pivot to security role (SOC analyst, security analyst or similar), keep building in public, and keep learning.
